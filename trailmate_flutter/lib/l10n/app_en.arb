@@ -1,0 +1,570 @@
+{
+  "@@locale": "en",
+
+  "navDiscover": "Explore",
+  "navFriends": "Friends",
+  "navAiGuide": "AI Guide",
+  "navShop": "Shop",
+  "navProfile": "Profile",
+
+  "loginTitle": "Welcome back",
+  "loginSubtitle": "Your AI hiking companion",
+  "loginEmail": "Email",
+  "loginPassword": "Password",
+  "loginButton": "Sign In",
+  "loginForgotPassword": "Forgot password?",
+  "loginNoAccount": "Don't have an account? ",
+  "loginSignUp": "Sign Up",
+  "loginRememberMe": "Remember me",
+  "loginOrContinueWith": "Or continue with",
+  "loginResetPasswordTitle": "Reset Password",
+  "loginResetEmailHint": "Enter your email",
+  "loginResetSent": "Password reset link sent to your email",
+  "loginErrorPrefix": "Login error: ",
+  "loginGoogleError": "Google sign-in error: ",
+  "loginFacebookError": "Facebook sign-in error: ",
+
+  "registerTitle": "Create Account",
+  "registerSubtitle": "Start your hiking adventure",
+  "registerName": "Full Name",
+  "registerEmail": "Email",
+  "registerPassword": "Password",
+  "registerConfirmPassword": "Confirm Password",
+  "registerButton": "Create Account",
+  "registerAlreadyHaveAccount": "Already have an account? ",
+  "registerSignIn": "Sign in",
+  "registerOrSignUpWith": "Or sign up with",
+  "registerAgreePrefix": "I agree to the ",
+  "registerSuccessMessage": "Registration successful! You can now login.",
+  "registerErrorPrefix": "Registration failed: ",
+  "registerGoogleSuccess": "Account created with Google!",
+  "registerFacebookSuccess": "Account created with Facebook!",
+  "registerGoogleError": "Google sign-up error: ",
+  "registerFacebookError": "Facebook sign-up error: ",
+  "registerAgreeTermsRequired": "Please agree to the Terms of Service and Privacy Policy",
+
+  "validationRequired": "This field is required",
+  "validationEmailRequired": "Please enter your email",
+  "validationEmailInvalid": "Please enter a valid email address",
+  "validationPasswordRequired": "Please enter your password",
+  "validationPasswordMin": "Password must be at least 8 characters",
+  "validationPasswordMatch": "Passwords do not match",
+  "validationNameRequired": "Please enter your name",
+  "validationConfirmPasswordRequired": "Please confirm your password",
+
+  "agreePrefix": "By continuing, you agree to our",
+  "agreeAnd": "and",
+  "termsOfService": "Terms of Service",
+  "privacyPolicy": "Privacy Policy",
+
+  "cancel": "Cancel",
+  "confirm": "Confirm",
+  "retry": "Retry",
+  "close": "Close",
+  "send": "Send",
+  "edit": "Edit",
+  "search": "Search",
+  "filter": "Filter",
+  "share": "Share",
+  "all": "All",
+  "error": "Error",
+  "loading": "Loading...",
+  "selectLanguage": "Select Language",
+  "langKazakh": "Қазақша",
+  "langRussian": "Русский",
+  "langEnglish": "English",
+  "errorLoadingPrefix": "Loading error: ",
+  "errorPrefix": "Error: ",
+
+  "discoverHeading": "Find Routes",
+  "discoverFilterDifficulty": "Filter by Difficulty",
+  "discoverAllRoutes": "All Routes",
+  "discoverEasy": "Easy",
+  "discoverModerate": "Moderate",
+  "discoverHard": "Hard",
+  "discoverAiReco": "AI Recommendations",
+  "discoverAiRecoSubtitle": "Perfect trails based on your preferences!",
+  "discoverNoTrails": "No trails found",
+  "discoverViewTrail": "View Trail",
+  "discoverFindFriends": "Find Friends",
+  "discoverTouristsSuffix": "tourists",
+  "discoverFilterLabel": "Filter: {difficulty}",
+  "@discoverFilterLabel": {
+    "placeholders": {
+      "difficulty": { "type": "String" }
+    }
+  },
+  "discoverGoToFriendsTab": "Go to the Friends tab to find hiking partners",
+
+  "partnersHeading": "Verified Travelers",
+  "partnersAiMatch": "AI Partner Matching",
+  "partnersAiMatchSubtitle": "Find verified hiking companions based on your style and interests!",
+  "partnersFindNew": "Find New Friends",
+  "partnersFilterExp": "Filter by Experience",
+  "partnersAll": "All",
+  "partnersBeginner": "Beginner",
+  "partnersIntermediate": "Intermediate",
+  "partnersAdvanced": "Advanced",
+  "partnersNoFound": "No partners found",
+  "partnersUpcomingHikes": "Upcoming Hikes",
+  "partnersChat": "Chat",
+  "partnersConnect": "Connect",
+  "partnersMsgSent": "Message sent!",
+  "partnersConnectMessage": "Hi! I'd like to connect for hiking together!",
+  "partnersJoin": "Join",
+  "partnersJoinSuccess": "You successfully joined the hike!",
+  "partnersOrganizer": "Organizer: {name}",
+  "@partnersOrganizer": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "partnersSpotsLeft": "{n} spots left",
+  "@partnersSpotsLeft": {
+    "placeholders": {
+      "n": { "type": "int" }
+    }
+  },
+  "partnersLastActive": "Active {time}",
+  "@partnersLastActive": {
+    "placeholders": {
+      "time": { "type": "String" }
+    }
+  },
+  "partnersLoginRequired": "Please sign in to your account",
+  "partnersSearchTitle": "Search Partners",
+  "partnersLocationLabel": "Location",
+  "partnersLocationHint": "e.g. Almaty",
+  "partnersSearchButton": "Search",
+  "partnersHikesCount": "{n} hikes",
+  "@partnersHikesCount": {
+    "placeholders": {
+      "n": { "type": "int" }
+    }
+  },
+  "partnersLevel": "Lvl. {n}",
+  "@partnersLevel": {
+    "placeholders": {
+      "n": { "type": "int" }
+    }
+  },
+  "partnersInterests": "Interests",
+
+  "aiChat": "Chat",
+  "aiRoutes": "Routes",
+  "aiNature": "Nature",
+  "aiSafety": "Safety",
+  "aiEco": "Eco Guide",
+  "aiThinking": "AI is thinking...",
+  "aiErrorConnection": "AI connection error. Check your connection and try again.",
+  "aiInputHint": "Ask a question...",
+  "aiInputHintWithMedia": "Describe or send...",
+  "aiWelcomeMessage": "Hello! I'm your AI hiking assistant. Ask me about trails, safety, nature, or gear! You can send a photo and I'll identify plants, animals, and give advice.",
+  "aiQuickTip1": "Recommend a trail for a beginner",
+  "aiQuickTip2": "What to take on a hike?",
+  "aiQuickTip3": "Safety tips",
+  "aiQuickTip4": "How to identify a plant?",
+  "aiRoutesTip1": "Weekend trail for a beginner",
+  "aiRoutesTip2": "Best trails for photography",
+  "aiRoutesTip3": "Trail with 500m elevation gain",
+  "aiRoutesTip4": "Safe winter trail",
+  "aiRoutesTitle": "Ask AI about routes",
+  "aiRoutesSubtitle": "Recommendations based on weather, difficulty and your level",
+  "aiNatureTitle": "Nature Expert",
+  "aiNatureSubtitle": "Describe a plant, animal or mushroom — AI will help identify it",
+  "aiNatureWarning": "Never eat unidentified plants or mushrooms",
+  "aiNatureTip1": "Tall tree with white bark",
+  "aiNatureTip2": "Red berries in the forest — edible?",
+  "aiNatureTip3": "What mushrooms grow in autumn?",
+  "aiSafetyTitle": "Safety Coach",
+  "aiSafetyEmergencyPlan": "Emergency Action Plan",
+  "aiSafetyEmergencySubtitle": "Auto-generated protocol",
+  "aiSafetyGearList": "Gear Checklist",
+  "aiSafetyGearSubtitle": "Personalized for your trail",
+  "aiSafetyTip1": "What to do if I get lost?",
+  "aiSafetyTip2": "3-day gear list",
+  "aiSafetyTip3": "First aid for snake bite",
+  "aiSafetyMoreDetails": "{title}: tell me more",
+  "@aiSafetyMoreDetails": {
+    "placeholders": {
+      "title": { "type": "String" }
+    }
+  },
+  "aiEcoTitle": "Eco Guide",
+  "aiEcoSubtitle": "Ask about Leave No Trace principles and eco-friendly hiking",
+  "aiEcoTip1": "Leave No Trace principles",
+  "aiEcoTip2": "How to dispose of waste on a hike?",
+  "aiEcoTip3": "Eco-friendly gear",
+  "aiImageDescribeHint": "What is in this image? Describe in detail.",
+
+  "shopCategories": "Shop by Category",
+  "shopBackpacks": "Backpacks",
+  "shopFootwear": "Footwear",
+  "shopClothing": "Clothing",
+  "shopCamping": "Camping",
+  "shopFeatured": "Featured Products",
+  "shopNoProducts": "No products available",
+  "shopCart": "Cart",
+  "shopCartClear": "Clear",
+  "shopCartEmpty": "Cart is empty",
+  "shopCartEmptyHint": "Add items to purchase",
+  "shopAddToCart": "Add to Cart",
+  "shopInCart": "In Cart ({n})",
+  "@shopInCart": {
+    "placeholders": {
+      "n": { "type": "int" }
+    }
+  },
+  "shopTotal": "Total:",
+  "shopCheckout": "Checkout",
+  "shopOrderPlaced": "Order placed successfully!",
+  "shopSellItem": "Sell Item",
+  "shopContact": "Contact",
+  "shopMsgYour": "Your message",
+  "shopMsgSent": "Message sent to {name}",
+  "@shopMsgSent": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "shopAddedToCart": "{name} added to cart",
+  "@shopAddedToCart": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "shopSharePrefix": "Share: {name} - ${price}",
+  "@shopSharePrefix": {
+    "placeholders": {
+      "name": { "type": "String" },
+      "price": { "type": "String" }
+    }
+  },
+  "shopCheckoutTitle": "Checkout",
+  "shopContactTitle": "Contact {name}",
+  "@shopContactTitle": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+
+  "profileStats": "Statistics",
+  "profileHikes": "Hikes",
+  "profileDistance": "Distance",
+  "profileElevation": "Elevation",
+  "profileDays": "Days",
+  "profileActivity": "Activity",
+  "profileGoals": "Goals 2024",
+  "profileRecentHikes": "Recent Hikes",
+  "profileAchievements": "Achievements",
+  "profileFavoriteTrail": "Favorite Trail",
+  "profileAiInsights": "AI Insights",
+  "profilePhotos": "Photos",
+  "profileNoPhotos": "No photos yet",
+  "profileNoPhotosHint": "Add photos from camera or gallery",
+  "profileMyPhotos": "My Photos",
+  "profileMemberSince": "Member since {date}",
+  "@profileMemberSince": {
+    "placeholders": {
+      "date": { "type": "String" }
+    }
+  },
+  "profileVisited": "Visited {n} times this year",
+  "@profileVisited": {
+    "placeholders": {
+      "n": { "type": "int" }
+    }
+  },
+  "profileVisit": "Visit",
+  "profileMaxLevel": "Maximum level!",
+  "profileEarned": "Earned!",
+  "profileNotEarned": "Not yet earned",
+  "profileLevel": "Level {level}",
+  "@profileLevel": {
+    "placeholders": {
+      "level": { "type": "int" }
+    }
+  },
+  "profileNextLevel": "Level {current} / {max}\nNext: level {next}",
+  "@profileNextLevel": {
+    "placeholders": {
+      "current": { "type": "int" },
+      "max": { "type": "int" },
+      "next": { "type": "int" }
+    }
+  },
+  "profileAiInsightRefreshHint": "Tap refresh to generate personalized insights",
+  "profileHikesMonthly": "Hikes by Month",
+  "profileDistanceCumulative": "Cumulative Distance (km)",
+  "profileHikesTooltip": "{n} hikes",
+  "@profileHikesTooltip": {
+    "placeholders": {
+      "n": { "type": "int" }
+    }
+  },
+  "profileDistanceTooltip": "{n} km",
+  "@profileDistanceTooltip": {
+    "placeholders": {
+      "n": { "type": "String" }
+    }
+  },
+  "profileEditButton": "Edit",
+  "profileSettingsButton": "Settings",
+  "profilePhotoError": "Error picking image: {error}",
+  "@profilePhotoError": {
+    "placeholders": {
+      "error": { "type": "String" }
+    }
+  },
+  "profileHikeDetails": "Details",
+  "profileHikeDate": "Date: {date}",
+  "@profileHikeDate": {
+    "placeholders": {
+      "date": { "type": "String" }
+    }
+  },
+  "profileHikeDistanceLabel": "Distance: {distance}",
+  "@profileHikeDistanceLabel": {
+    "placeholders": {
+      "distance": { "type": "String" }
+    }
+  },
+  "profileHikeTimeLabel": "Duration: {time}",
+  "@profileHikeTimeLabel": {
+    "placeholders": {
+      "time": { "type": "String" }
+    }
+  },
+  "profileHikeElevationLabel": "Elevation: {elevation}m",
+  "@profileHikeElevationLabel": {
+    "placeholders": {
+      "elevation": { "type": "int" }
+    }
+  },
+  "profileHikePhotosLabel": "Photos: {n}",
+  "@profileHikePhotosLabel": {
+    "placeholders": {
+      "n": { "type": "int" }
+    }
+  },
+  "profileHikePartnersLabel": "Partners: {partners}",
+  "@profileHikePartnersLabel": {
+    "placeholders": {
+      "partners": { "type": "String" }
+    }
+  },
+  "profileHikePhotosCount": "{n} photos",
+  "@profileHikePhotosCount": {
+    "placeholders": {
+      "n": { "type": "int" }
+    }
+  },
+
+  "searchHint": "Search trails, partners, products...",
+  "searchEnterTerm": "Enter a search term",
+  "searchNoResults": "No results for \"{query}\"",
+  "@searchNoResults": {
+    "placeholders": {
+      "query": { "type": "String" }
+    }
+  },
+  "searchSuggestFor": "Search for:",
+  "searchTrails": "Trails",
+  "searchPartners": "Hiking Partners",
+  "searchProducts": "Gear & Products",
+  "searchTrailsCount": "Trails ({n})",
+  "@searchTrailsCount": {
+    "placeholders": {
+      "n": { "type": "int" }
+    }
+  },
+  "searchPartnersCount": "Partners ({n})",
+  "@searchPartnersCount": {
+    "placeholders": {
+      "n": { "type": "int" }
+    }
+  },
+  "searchProductsCount": "Products ({n})",
+  "@searchProductsCount": {
+    "placeholders": {
+      "n": { "type": "int" }
+    }
+  },
+
+  "messagesTitle": "Messages",
+  "messagesEmpty": "No conversations yet",
+  "messagesEmptyHint": "Start chatting with hiking partners!",
+  "chatInputHint": "Type a message...",
+  "chatNoMessages": "No messages yet",
+  "chatStartConversation": "Start a conversation!",
+  "chatSendFailed": "Failed to send message: {error}",
+  "@chatSendFailed": {
+    "placeholders": {
+      "error": { "type": "String" }
+    }
+  },
+
+  "trailNotFound": "Trail not found",
+  "trailWeatherLoading": "Loading weather...",
+  "trailMap": "Map",
+  "trailOpenMap": "Open Map",
+  "trailOffline": "Offline",
+  "trailDescription": "Description",
+  "trailAiReco": "AI Recommendation",
+  "trailStartRoute": "Start Route",
+  "trailDistance": "Distance",
+  "trailTime": "Time",
+  "trailRating": "Rating",
+  "trailMapsError": "Could not open maps application",
+  "trailSharePrefix": "Share: {name}",
+  "@trailSharePrefix": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+
+  "editProfileTitle": "Edit Profile",
+  "editProfilePersonalInfo": "Personal Information",
+  "editProfileNameLabel": "Name *",
+  "editProfileNameRequired": "Name is required",
+  "editProfileExperience": "Experience Level",
+  "editProfileLocation": "Location",
+  "editProfileBio": "Bio",
+  "editProfileSave": "Save Changes",
+  "profileUpdated": "Profile updated successfully!",
+
+  "settingsTitle": "Settings",
+  "settingsPasswordChanged": "Password updated successfully",
+  "settingsEmailChanged": "Email updated successfully",
+  "settingsLogout": "Sign Out",
+  "settingsPasswordNew": "New Password",
+  "settingsPasswordConfirm": "Confirm Password",
+  "settingsPasswordMin": "Password must be at least 6 characters",
+  "settingsPasswordMismatch": "Passwords do not match",
+  "settingsAccount": "Account",
+  "settingsEditProfile": "Edit Profile",
+  "settingsChangePassword": "Change Password",
+  "settingsChangeEmail": "Change Email",
+  "settingsPreferences": "Preferences",
+  "settingsPushNotifications": "Push Notifications",
+  "settingsPushNotificationsSubtitle": "Receive hiking updates and reminders",
+  "settingsLocationServices": "Location Services",
+  "settingsLocationServicesSubtitle": "Enable GPS for trail navigation",
+  "settingsDarkMode": "Dark Mode",
+  "settingsDarkModeSubtitle": "Reduce eye strain in low light",
+  "settingsUnitsLanguage": "Units & Language",
+  "settingsDistanceUnit": "Distance Unit",
+  "settingsDistanceKm": "Kilometers",
+  "settingsDistanceMi": "Miles",
+  "settingsLanguage": "Language",
+  "settingsPrivacySecurity": "Privacy & Security",
+  "settingsProfileVisibility": "Profile Visibility",
+  "settingsProfileVisibilitySubtitle": "Control who can see your profile",
+  "settingsActivityHistory": "Activity History",
+  "settingsActivityHistorySubtitle": "Manage your hiking history",
+  "settingsDownloadData": "Download My Data",
+  "settingsSupport": "Support",
+  "settingsHelpCenter": "Help Center",
+  "settingsSendFeedback": "Send Feedback",
+  "settingsAbout": "About",
+  "settingsVersion": "Version 1.0.0",
+  "settingsChangePasswordTitle": "Change Password",
+  "settingsCurrentPassword": "Current Password",
+  "settingsChangeEmailTitle": "Change Email",
+  "settingsNewEmail": "New Email Address",
+  "settingsConfirmPasswordLabel": "Confirm Password",
+  "settingsUpdate": "Update",
+  "settingsSelectLanguage": "Select Language",
+  "settingsProfileVisibilityTitle": "Profile Visibility",
+  "settingsVisibilityEveryone": "Everyone",
+  "settingsVisibilityFriends": "Friends Only",
+  "settingsVisibilityPrivate": "Private",
+  "settingsSignOutTitle": "Sign Out",
+  "settingsSignOutConfirm": "Are you sure you want to sign out?",
+  "settingsSignOut": "Sign Out",
+  "settingsFeedbackTitle": "Send Feedback",
+  "settingsFeedbackHint": "Tell us what you think...",
+  "settingsFeedbackSendEmail": "Send via Email",
+  "settingsFeedbackSubmit": "Submit",
+  "settingsFeedbackThankYou": "Thank you for your feedback!",
+  "settingsDataDownloadTitle": "Download Your Data",
+  "settingsDataDownloadContent": "We will prepare a summary of your data including profile, hiking history, and preferences.",
+  "settingsDataExportEmail": "Export & Email",
+  "settingsDataExportError": "Error preparing data: {error}",
+  "@settingsDataExportError": {
+    "placeholders": {
+      "error": { "type": "String" }
+    }
+  },
+  "settingsDataExportNoEmail": "Data export prepared. Could not open email client.",
+
+  "activityTitle": "Activity History",
+  "activityNoHistory": "No hiking history yet",
+  "activityNoHistoryHint": "Start exploring trails to build your history!",
+
+  "helpTitle": "Help Center",
+  "helpHowCanWeHelp": "How can we help?",
+  "helpFindAnswers": "Find answers to common questions below",
+  "helpFAQTitle": "Frequently Asked Questions",
+  "helpStillNeedHelp": "Still need help?",
+  "helpEmailSupport": "Email Support",
+
+  "offlineMapSaved": "Map \"{name}\" saved for offline",
+  "@offlineMapSaved": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "offlineMapSaveError": "Save error: {error}",
+  "@offlineMapSaveError": {
+    "placeholders": {
+      "error": { "type": "String" }
+    }
+  },
+  "offlineMapSavedRoutes": "Saved Routes",
+  "offlineMapSavedTooltip": "Saved",
+  "offlineMapSaveTooltip": "Save for offline",
+
+  "addProductTitle": "Add Product",
+  "addProductSuccess": "Product added successfully!",
+  "addProductInfo": "Product Information",
+  "addProductName": "Product Name *",
+  "addProductBrand": "Brand *",
+  "addProductPrice": "Price *",
+  "addProductOriginalPrice": "Original Price",
+  "addProductCategory": "Category",
+  "addProductCondition": "Condition",
+  "addProductFeatures": "Features (comma-separated)",
+  "addProductFeaturesHint": "Waterproof, Lightweight, Durable",
+  "addProductImageUrl": "Image URL",
+  "addProductSellerInfo": "Seller Information",
+  "addProductSellerName": "Seller Name *",
+  "addProductSellerType": "Seller Type",
+  "addProductSellerLocation": "Location *",
+  "addProductSubmit": "Add Product",
+  "addProductNameRequired": "Name is required",
+  "addProductBrandRequired": "Brand is required",
+  "addProductPriceRequired": "Price is required",
+  "addProductPriceInvalid": "Invalid price",
+  "addProductSellerNameRequired": "Seller name is required",
+  "addProductLocationRequired": "Location is required",
+
+  "addTripButton": "Add Trip",
+  "addTripTitle": "Create Trip",
+  "addTripSuccess": "Trip created successfully!",
+  "addTripError": "Error creating trip: {error}",
+  "@addTripError": {
+    "placeholders": {
+      "error": { "type": "String" }
+    }
+  },
+  "addTripTitleLabel": "Trip Title",
+  "addTripTitleRequired": "Title is required",
+  "addTripDateLabel": "Date",
+  "addTripDateRequired": "Date is required",
+  "addTripLocationLabel": "Location",
+  "addTripLocationRequired": "Location is required",
+  "addTripDifficultyLabel": "Difficulty",
+  "addTripMaxParticipants": "Max Participants",
+  "addTripSubmit": "Create Trip"
+}

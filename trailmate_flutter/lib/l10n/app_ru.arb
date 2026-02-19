@@ -1,0 +1,570 @@
+{
+  "@@locale": "ru",
+
+  "navDiscover": "Открыть",
+  "navFriends": "Друзья",
+  "navAiGuide": "AI Гид",
+  "navShop": "Магазин",
+  "navProfile": "Профиль",
+
+  "loginTitle": "С возвращением",
+  "loginSubtitle": "Ваш ИИ-помощник для походов",
+  "loginEmail": "Эл. почта",
+  "loginPassword": "Пароль",
+  "loginButton": "Войти",
+  "loginForgotPassword": "Забыли пароль?",
+  "loginNoAccount": "Нет аккаунта? ",
+  "loginSignUp": "Зарегистрироваться",
+  "loginRememberMe": "Запомнить меня",
+  "loginOrContinueWith": "Или продолжить с",
+  "loginResetPasswordTitle": "Восстановление пароля",
+  "loginResetEmailHint": "Введите вашу эл. почту",
+  "loginResetSent": "Ссылка для сброса пароля отправлена на вашу почту",
+  "loginErrorPrefix": "Ошибка входа: ",
+  "loginGoogleError": "Ошибка входа через Google: ",
+  "loginFacebookError": "Ошибка входа через Facebook: ",
+
+  "registerTitle": "Создать аккаунт",
+  "registerSubtitle": "Начните своё приключение в походе",
+  "registerName": "Полное имя",
+  "registerEmail": "Эл. почта",
+  "registerPassword": "Пароль",
+  "registerConfirmPassword": "Подтвердить пароль",
+  "registerButton": "Создать аккаунт",
+  "registerAlreadyHaveAccount": "Уже есть аккаунт? ",
+  "registerSignIn": "Войти",
+  "registerOrSignUpWith": "Или зарегистрироваться через",
+  "registerAgreePrefix": "Я соглашаюсь с ",
+  "registerSuccessMessage": "Регистрация успешна! Теперь вы можете войти.",
+  "registerErrorPrefix": "Ошибка регистрации: ",
+  "registerGoogleSuccess": "Аккаунт создан через Google!",
+  "registerFacebookSuccess": "Аккаунт создан через Facebook!",
+  "registerGoogleError": "Ошибка регистрации через Google: ",
+  "registerFacebookError": "Ошибка регистрации через Facebook: ",
+  "registerAgreeTermsRequired": "Пожалуйста, согласитесь с Условиями использования и Политикой конфиденциальности",
+
+  "validationRequired": "Это поле обязательно",
+  "validationEmailRequired": "Пожалуйста, введите вашу эл. почту",
+  "validationEmailInvalid": "Пожалуйста, введите корректный адрес эл. почты",
+  "validationPasswordRequired": "Пожалуйста, введите ваш пароль",
+  "validationPasswordMin": "Пароль должен содержать не менее 8 символов",
+  "validationPasswordMatch": "Пароли не совпадают",
+  "validationNameRequired": "Пожалуйста, введите ваше имя",
+  "validationConfirmPasswordRequired": "Пожалуйста, подтвердите ваш пароль",
+
+  "agreePrefix": "Продолжая, вы соглашаетесь с нашими",
+  "agreeAnd": "и",
+  "termsOfService": "Условиями использования",
+  "privacyPolicy": "Политикой конфиденциальности",
+
+  "cancel": "Отмена",
+  "confirm": "Подтвердить",
+  "retry": "Повторить",
+  "close": "Закрыть",
+  "send": "Отправить",
+  "edit": "Редактировать",
+  "search": "Поиск",
+  "filter": "Фильтр",
+  "share": "Поделиться",
+  "all": "Все",
+  "error": "Ошибка",
+  "loading": "Загрузка...",
+  "selectLanguage": "Выберите язык",
+  "langKazakh": "Қазақша",
+  "langRussian": "Русский",
+  "langEnglish": "English",
+  "errorLoadingPrefix": "Ошибка загрузки: ",
+  "errorPrefix": "Ошибка: ",
+
+  "discoverHeading": "Найти маршруты",
+  "discoverFilterDifficulty": "Фильтр по сложности",
+  "discoverAllRoutes": "Все маршруты",
+  "discoverEasy": "Легко",
+  "discoverModerate": "Средне",
+  "discoverHard": "Сложно",
+  "discoverAiReco": "Рекомендации AI",
+  "discoverAiRecoSubtitle": "Идеальные маршруты на основе ваших предпочтений!",
+  "discoverNoTrails": "Маршруты не найдены",
+  "discoverViewTrail": "Посмотреть маршрут",
+  "discoverFindFriends": "Найти друзей",
+  "discoverTouristsSuffix": "туристов",
+  "discoverFilterLabel": "Фильтр: {difficulty}",
+  "@discoverFilterLabel": {
+    "placeholders": {
+      "difficulty": { "type": "String" }
+    }
+  },
+  "discoverGoToFriendsTab": "Перейдите на вкладку \"Друзья\" для поиска партнёров",
+
+  "partnersHeading": "Проверенные путешественники",
+  "partnersAiMatch": "Подбор единомышленников AI",
+  "partnersAiMatchSubtitle": "Найдите проверенных спутников для походов на основе вашего стиля и интересов!",
+  "partnersFindNew": "Найти новых друзей",
+  "partnersFilterExp": "Фильтр по опыту",
+  "partnersAll": "Все",
+  "partnersBeginner": "Начинающий",
+  "partnersIntermediate": "Средний",
+  "partnersAdvanced": "Опытный",
+  "partnersNoFound": "Партнёры не найдены",
+  "partnersUpcomingHikes": "Предстоящие походы",
+  "partnersChat": "Чат",
+  "partnersConnect": "Связаться",
+  "partnersMsgSent": "Сообщение отправлено!",
+  "partnersConnectMessage": "Привет! Хочу связаться для совместных походов!",
+  "partnersJoin": "Присоединиться",
+  "partnersJoinSuccess": "Вы успешно присоединились к походу!",
+  "partnersOrganizer": "Организатор: {name}",
+  "@partnersOrganizer": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "partnersSpotsLeft": "Осталось {n} мест",
+  "@partnersSpotsLeft": {
+    "placeholders": {
+      "n": { "type": "int" }
+    }
+  },
+  "partnersLastActive": "Активен {time}",
+  "@partnersLastActive": {
+    "placeholders": {
+      "time": { "type": "String" }
+    }
+  },
+  "partnersLoginRequired": "Пожалуйста, войдите в аккаунт",
+  "partnersSearchTitle": "Поиск партнёров",
+  "partnersLocationLabel": "Местоположение",
+  "partnersLocationHint": "Например: Алматы",
+  "partnersSearchButton": "Поиск",
+  "partnersHikesCount": "{n} походов",
+  "@partnersHikesCount": {
+    "placeholders": {
+      "n": { "type": "int" }
+    }
+  },
+  "partnersLevel": "Ур. {n}",
+  "@partnersLevel": {
+    "placeholders": {
+      "n": { "type": "int" }
+    }
+  },
+  "partnersInterests": "Интересы",
+
+  "aiChat": "Чат",
+  "aiRoutes": "Маршруты",
+  "aiNature": "Природа",
+  "aiSafety": "Безопасность",
+  "aiEco": "Эко-гид",
+  "aiThinking": "ИИ думает...",
+  "aiErrorConnection": "Ошибка подключения к ИИ. Проверьте соединение и попробуйте снова.",
+  "aiInputHint": "Задайте вопрос...",
+  "aiInputHintWithMedia": "Опишите или отправьте...",
+  "aiWelcomeMessage": "Здравствуйте! Я ваш ИИ-помощник для походов. Спрашивайте меня о маршрутах, безопасности, природе или снаряжении! Вы можете отправить фото — я определю растения, животных и дам советы.",
+  "aiQuickTip1": "Порекомендуй маршрут для новичка",
+  "aiQuickTip2": "Что взять в поход?",
+  "aiQuickTip3": "Советы по безопасности",
+  "aiQuickTip4": "Как определить растение?",
+  "aiRoutesTip1": "Маршрут на выходные для новичка",
+  "aiRoutesTip2": "Лучшие маршруты для фотосъёмки",
+  "aiRoutesTip3": "Маршрут с набором высоты 500м",
+  "aiRoutesTip4": "Безопасный маршрут на зиму",
+  "aiRoutesTitle": "Спросите ИИ о маршрутах",
+  "aiRoutesSubtitle": "Рекомендации по погоде, сложности и вашему уровню",
+  "aiNatureTitle": "Эксперт по природе",
+  "aiNatureSubtitle": "Опишите растение, животное или гриб — ИИ поможет определить",
+  "aiNatureWarning": "Никогда не ешьте неопознанные растения или грибы",
+  "aiNatureTip1": "Высокое дерево с белой корой",
+  "aiNatureTip2": "Красные ягоды в лесу — съедобны?",
+  "aiNatureTip3": "Какие грибы растут осенью?",
+  "aiSafetyTitle": "Тренер по безопасности",
+  "aiSafetyEmergencyPlan": "План действий в ЧС",
+  "aiSafetyEmergencySubtitle": "Автоматически сгенерированный протокол",
+  "aiSafetyGearList": "Список снаряжения",
+  "aiSafetyGearSubtitle": "Персонализирован для вашего маршрута",
+  "aiSafetyTip1": "Что делать если заблудился?",
+  "aiSafetyTip2": "Список снаряжения на 3 дня",
+  "aiSafetyTip3": "Первая помощь при укусе змеи",
+  "aiSafetyMoreDetails": "{title}: расскажи подробнее",
+  "@aiSafetyMoreDetails": {
+    "placeholders": {
+      "title": { "type": "String" }
+    }
+  },
+  "aiEcoTitle": "Эко-гид",
+  "aiEcoSubtitle": "Спросите о принципах \"Не оставляй следов\" и экологичном походе",
+  "aiEcoTip1": "Принципы Leave No Trace",
+  "aiEcoTip2": "Как утилизировать мусор в походе?",
+  "aiEcoTip3": "Экологичное снаряжение",
+  "aiImageDescribeHint": "Что на этом изображении? Опиши подробно.",
+
+  "shopCategories": "Покупки по категории",
+  "shopBackpacks": "Рюкзаки",
+  "shopFootwear": "Обувь",
+  "shopClothing": "Одежда",
+  "shopCamping": "Кемпинг",
+  "shopFeatured": "Рекомендуемые товары",
+  "shopNoProducts": "Нет товаров",
+  "shopCart": "Корзина",
+  "shopCartClear": "Очистить",
+  "shopCartEmpty": "Корзина пуста",
+  "shopCartEmptyHint": "Добавьте товары для покупки",
+  "shopAddToCart": "В корзину",
+  "shopInCart": "В корзине ({n})",
+  "@shopInCart": {
+    "placeholders": {
+      "n": { "type": "int" }
+    }
+  },
+  "shopTotal": "Итого:",
+  "shopCheckout": "Оформить заказ",
+  "shopOrderPlaced": "Заказ успешно оформлен!",
+  "shopSellItem": "Sell Item",
+  "shopContact": "Контакт",
+  "shopMsgYour": "Ваше сообщение",
+  "shopMsgSent": "Сообщение отправлено {name}",
+  "@shopMsgSent": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "shopAddedToCart": "{name} добавлен в корзину",
+  "@shopAddedToCart": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "shopSharePrefix": "Поделиться: {name} - ${price}",
+  "@shopSharePrefix": {
+    "placeholders": {
+      "name": { "type": "String" },
+      "price": { "type": "String" }
+    }
+  },
+  "shopCheckoutTitle": "Оформление заказа",
+  "shopContactTitle": "Контакт {name}",
+  "@shopContactTitle": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+
+  "profileStats": "Статистика",
+  "profileHikes": "Походы",
+  "profileDistance": "Расстояние",
+  "profileElevation": "Высота",
+  "profileDays": "Дни",
+  "profileActivity": "Активность",
+  "profileGoals": "Цели 2024",
+  "profileRecentHikes": "Недавние походы",
+  "profileAchievements": "Достижения",
+  "profileFavoriteTrail": "Любимая тропа",
+  "profileAiInsights": "Инсайты AI",
+  "profilePhotos": "Фото",
+  "profileNoPhotos": "Нет фотографий",
+  "profileNoPhotosHint": "Добавьте фото из камеры или галереи",
+  "profileMyPhotos": "Мои фотографии",
+  "profileMemberSince": "Участник с {date}",
+  "@profileMemberSince": {
+    "placeholders": {
+      "date": { "type": "String" }
+    }
+  },
+  "profileVisited": "Посещено {n} раз в этом году",
+  "@profileVisited": {
+    "placeholders": {
+      "n": { "type": "int" }
+    }
+  },
+  "profileVisit": "Посетить",
+  "profileMaxLevel": "Максимальный уровень!",
+  "profileEarned": "Получено!",
+  "profileNotEarned": "Ещё не получено",
+  "profileLevel": "Уровень {level}",
+  "@profileLevel": {
+    "placeholders": {
+      "level": { "type": "int" }
+    }
+  },
+  "profileNextLevel": "Уровень {current} / {max}\nСледующий: уровень {next}",
+  "@profileNextLevel": {
+    "placeholders": {
+      "current": { "type": "int" },
+      "max": { "type": "int" },
+      "next": { "type": "int" }
+    }
+  },
+  "profileAiInsightRefreshHint": "Нажмите обновить для персональных инсайтов",
+  "profileHikesMonthly": "Походы по месяцам",
+  "profileDistanceCumulative": "Общая дистанция (км)",
+  "profileHikesTooltip": "{n} походов",
+  "@profileHikesTooltip": {
+    "placeholders": {
+      "n": { "type": "int" }
+    }
+  },
+  "profileDistanceTooltip": "{n} км",
+  "@profileDistanceTooltip": {
+    "placeholders": {
+      "n": { "type": "String" }
+    }
+  },
+  "profileEditButton": "Редактировать",
+  "profileSettingsButton": "Настройки",
+  "profilePhotoError": "Ошибка выбора фото: {error}",
+  "@profilePhotoError": {
+    "placeholders": {
+      "error": { "type": "String" }
+    }
+  },
+  "profileHikeDetails": "Подробности",
+  "profileHikeDate": "Дата: {date}",
+  "@profileHikeDate": {
+    "placeholders": {
+      "date": { "type": "String" }
+    }
+  },
+  "profileHikeDistanceLabel": "Расстояние: {distance}",
+  "@profileHikeDistanceLabel": {
+    "placeholders": {
+      "distance": { "type": "String" }
+    }
+  },
+  "profileHikeTimeLabel": "Время: {time}",
+  "@profileHikeTimeLabel": {
+    "placeholders": {
+      "time": { "type": "String" }
+    }
+  },
+  "profileHikeElevationLabel": "Высота: {elevation}м",
+  "@profileHikeElevationLabel": {
+    "placeholders": {
+      "elevation": { "type": "int" }
+    }
+  },
+  "profileHikePhotosLabel": "Фото: {n}",
+  "@profileHikePhotosLabel": {
+    "placeholders": {
+      "n": { "type": "int" }
+    }
+  },
+  "profileHikePartnersLabel": "Партнёры: {partners}",
+  "@profileHikePartnersLabel": {
+    "placeholders": {
+      "partners": { "type": "String" }
+    }
+  },
+  "profileHikePhotosCount": "{n} фото",
+  "@profileHikePhotosCount": {
+    "placeholders": {
+      "n": { "type": "int" }
+    }
+  },
+
+  "searchHint": "Поиск маршрутов, партнёров, товаров...",
+  "searchEnterTerm": "Введите поисковый запрос",
+  "searchNoResults": "Нет результатов для \"{query}\"",
+  "@searchNoResults": {
+    "placeholders": {
+      "query": { "type": "String" }
+    }
+  },
+  "searchSuggestFor": "Поиск:",
+  "searchTrails": "Маршруты",
+  "searchPartners": "Партнёры",
+  "searchProducts": "Снаряжение и товары",
+  "searchTrailsCount": "Маршруты ({n})",
+  "@searchTrailsCount": {
+    "placeholders": {
+      "n": { "type": "int" }
+    }
+  },
+  "searchPartnersCount": "Партнёры ({n})",
+  "@searchPartnersCount": {
+    "placeholders": {
+      "n": { "type": "int" }
+    }
+  },
+  "searchProductsCount": "Товары ({n})",
+  "@searchProductsCount": {
+    "placeholders": {
+      "n": { "type": "int" }
+    }
+  },
+
+  "messagesTitle": "Сообщения",
+  "messagesEmpty": "Нет диалогов",
+  "messagesEmptyHint": "Начните общение с партнёрами для походов!",
+  "chatInputHint": "Введите сообщение...",
+  "chatNoMessages": "Нет сообщений",
+  "chatStartConversation": "Начните разговор!",
+  "chatSendFailed": "Ошибка отправки: {error}",
+  "@chatSendFailed": {
+    "placeholders": {
+      "error": { "type": "String" }
+    }
+  },
+
+  "trailNotFound": "Тропа не найдена",
+  "trailWeatherLoading": "Загрузка погоды...",
+  "trailMap": "Карта",
+  "trailOpenMap": "Открыть карту",
+  "trailOffline": "Офлайн",
+  "trailDescription": "Описание",
+  "trailAiReco": "Рекомендация AI",
+  "trailStartRoute": "Начать маршрут",
+  "trailDistance": "Дистанция",
+  "trailTime": "Время",
+  "trailRating": "Рейтинг",
+  "trailMapsError": "Не удалось открыть карты",
+  "trailSharePrefix": "Поделиться: {name}",
+  "@trailSharePrefix": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+
+  "editProfileTitle": "Редактировать профиль",
+  "editProfilePersonalInfo": "Личная информация",
+  "editProfileNameLabel": "Имя *",
+  "editProfileNameRequired": "Имя обязательно",
+  "editProfileExperience": "Уровень опыта",
+  "editProfileLocation": "Местоположение",
+  "editProfileBio": "О себе",
+  "editProfileSave": "Сохранить изменения",
+  "profileUpdated": "Профиль успешно обновлён!",
+
+  "settingsTitle": "Настройки",
+  "settingsPasswordChanged": "Пароль успешно обновлён",
+  "settingsEmailChanged": "Email успешно обновлён",
+  "settingsLogout": "Выйти",
+  "settingsPasswordNew": "Новый пароль",
+  "settingsPasswordConfirm": "Подтвердить пароль",
+  "settingsPasswordMin": "Пароль должен содержать не менее 6 символов",
+  "settingsPasswordMismatch": "Пароли не совпадают",
+  "settingsAccount": "Аккаунт",
+  "settingsEditProfile": "Редактировать профиль",
+  "settingsChangePassword": "Изменить пароль",
+  "settingsChangeEmail": "Изменить Email",
+  "settingsPreferences": "Настройки",
+  "settingsPushNotifications": "Push-уведомления",
+  "settingsPushNotificationsSubtitle": "Получать обновления и напоминания о походах",
+  "settingsLocationServices": "Службы геолокации",
+  "settingsLocationServicesSubtitle": "Включить GPS для навигации по маршруту",
+  "settingsDarkMode": "Тёмный режим",
+  "settingsDarkModeSubtitle": "Снизить нагрузку на глаза при слабом освещении",
+  "settingsUnitsLanguage": "Единицы и язык",
+  "settingsDistanceUnit": "Единица расстояния",
+  "settingsDistanceKm": "Километры",
+  "settingsDistanceMi": "Мили",
+  "settingsLanguage": "Язык",
+  "settingsPrivacySecurity": "Конфиденциальность и безопасность",
+  "settingsProfileVisibility": "Видимость профиля",
+  "settingsProfileVisibilitySubtitle": "Контролируйте кто может видеть ваш профиль",
+  "settingsActivityHistory": "История активности",
+  "settingsActivityHistorySubtitle": "Управляйте историей походов",
+  "settingsDownloadData": "Скачать мои данные",
+  "settingsSupport": "Поддержка",
+  "settingsHelpCenter": "Центр помощи",
+  "settingsSendFeedback": "Отправить отзыв",
+  "settingsAbout": "О приложении",
+  "settingsVersion": "Версия 1.0.0",
+  "settingsChangePasswordTitle": "Изменить пароль",
+  "settingsCurrentPassword": "Текущий пароль",
+  "settingsChangeEmailTitle": "Изменить Email",
+  "settingsNewEmail": "Новый адрес эл. почты",
+  "settingsConfirmPasswordLabel": "Подтвердить пароль",
+  "settingsUpdate": "Обновить",
+  "settingsSelectLanguage": "Выберите язык",
+  "settingsProfileVisibilityTitle": "Видимость профиля",
+  "settingsVisibilityEveryone": "Все",
+  "settingsVisibilityFriends": "Только друзья",
+  "settingsVisibilityPrivate": "Приватный",
+  "settingsSignOutTitle": "Выйти",
+  "settingsSignOutConfirm": "Вы уверены, что хотите выйти?",
+  "settingsSignOut": "Выйти",
+  "settingsFeedbackTitle": "Отправить отзыв",
+  "settingsFeedbackHint": "Расскажите нам что вы думаете...",
+  "settingsFeedbackSendEmail": "Отправить по Email",
+  "settingsFeedbackSubmit": "Отправить",
+  "settingsFeedbackThankYou": "Спасибо за ваш отзыв!",
+  "settingsDataDownloadTitle": "Скачать ваши данные",
+  "settingsDataDownloadContent": "Мы подготовим сводку ваших данных, включая профиль, историю походов и настройки.",
+  "settingsDataExportEmail": "Экспортировать и отправить",
+  "settingsDataExportError": "Ошибка подготовки данных: {error}",
+  "@settingsDataExportError": {
+    "placeholders": {
+      "error": { "type": "String" }
+    }
+  },
+  "settingsDataExportNoEmail": "Данные подготовлены. Не удалось открыть почтовый клиент.",
+
+  "activityTitle": "История активности",
+  "activityNoHistory": "Нет истории походов",
+  "activityNoHistoryHint": "Начните исследовать маршруты, чтобы создать историю!",
+
+  "helpTitle": "Центр помощи",
+  "helpHowCanWeHelp": "Как мы можем помочь?",
+  "helpFindAnswers": "Найдите ответы на распространённые вопросы ниже",
+  "helpFAQTitle": "Часто задаваемые вопросы",
+  "helpStillNeedHelp": "Всё ещё нужна помощь?",
+  "helpEmailSupport": "Поддержка по Email",
+
+  "offlineMapSaved": "Карта \"{name}\" сохранена для офлайн",
+  "@offlineMapSaved": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "offlineMapSaveError": "Ошибка сохранения: {error}",
+  "@offlineMapSaveError": {
+    "placeholders": {
+      "error": { "type": "String" }
+    }
+  },
+  "offlineMapSavedRoutes": "Сохранённые маршруты",
+  "offlineMapSavedTooltip": "Сохранено",
+  "offlineMapSaveTooltip": "Сохранить для офлайн",
+
+  "addProductTitle": "Добавить товар",
+  "addProductSuccess": "Товар успешно добавлен!",
+  "addProductInfo": "Информация о товаре",
+  "addProductName": "Название товара *",
+  "addProductBrand": "Бренд *",
+  "addProductPrice": "Цена *",
+  "addProductOriginalPrice": "Первоначальная цена",
+  "addProductCategory": "Категория",
+  "addProductCondition": "Состояние",
+  "addProductFeatures": "Характеристики (через запятую)",
+  "addProductFeaturesHint": "Водонепроницаемый, Лёгкий, Прочный",
+  "addProductImageUrl": "URL изображения",
+  "addProductSellerInfo": "Информация о продавце",
+  "addProductSellerName": "Имя продавца *",
+  "addProductSellerType": "Тип продавца",
+  "addProductSellerLocation": "Местоположение *",
+  "addProductSubmit": "Добавить товар",
+  "addProductNameRequired": "Название обязательно",
+  "addProductBrandRequired": "Бренд обязателен",
+  "addProductPriceRequired": "Цена обязательна",
+  "addProductPriceInvalid": "Неверная цена",
+  "addProductSellerNameRequired": "Имя продавца обязательно",
+  "addProductLocationRequired": "Местоположение обязательно",
+
+  "addTripButton": "Добавить поход",
+  "addTripTitle": "Создать поход",
+  "addTripSuccess": "Поход успешно создан!",
+  "addTripError": "Ошибка создания похода: {error}",
+  "@addTripError": {
+    "placeholders": {
+      "error": { "type": "String" }
+    }
+  },
+  "addTripTitleLabel": "Название похода",
+  "addTripTitleRequired": "Название обязательно",
+  "addTripDateLabel": "Дата",
+  "addTripDateRequired": "Дата обязательна",
+  "addTripLocationLabel": "Местоположение",
+  "addTripLocationRequired": "Местоположение обязательно",
+  "addTripDifficultyLabel": "Сложность",
+  "addTripMaxParticipants": "Макс. участников",
+  "addTripSubmit": "Создать поход"
+}

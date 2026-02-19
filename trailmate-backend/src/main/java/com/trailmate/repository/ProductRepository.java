@@ -1,0 +1,25 @@
+package com.trailmate.repository;
+
+import com.trailmate.entity.Product;
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
+
+import java.util.List;
+
+@Repository
+public interface ProductRepository extends JpaRepository<Product, Long> {
+
+    List<Product> findByCategory(String category);
+
+    List<Product> findByBrand(String brand);
+
+    List<Product> findByNameContainingIgnoreCase(String name);
+
+    List<Product> findByPublishedTrue();
+
+    List<Product> findByCategoryAndPublishedTrue(String category);
+
+    List<Product> findByBrandAndPublishedTrue(String brand);
+
+    List<Product> findByNameContainingIgnoreCaseAndPublishedTrue(String name);
+}

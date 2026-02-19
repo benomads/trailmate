@@ -1,0 +1,570 @@
+{
+  "@@locale": "kk",
+
+  "navDiscover": "Іздеу",
+  "navFriends": "Серіктер",
+  "navAiGuide": "ЖИ Нұсқаушы",
+  "navShop": "Дүкен",
+  "navProfile": "Профиль",
+
+  "loginTitle": "Қайта келдіңіз",
+  "loginSubtitle": "Жаяу жорыққа арналған ЖИ-серіктес",
+  "loginEmail": "Эл. пошта",
+  "loginPassword": "Құпия сөз",
+  "loginButton": "Кіру",
+  "loginForgotPassword": "Құпия сөзді ұмыттыңыз ба?",
+  "loginNoAccount": "Тіркелмедіңіз бе? ",
+  "loginSignUp": "Тіркелу",
+  "loginRememberMe": "Мені есте сақта",
+  "loginOrContinueWith": "Немесе жалғастыру",
+  "loginResetPasswordTitle": "Құпия сөзді қалпына келтіру",
+  "loginResetEmailHint": "Эл. поштаңызды енгізіңіз",
+  "loginResetSent": "Құпия сөзді қалпына келтіру сілтемесі поштаңызға жіберілді",
+  "loginErrorPrefix": "Кіру қатесі: ",
+  "loginGoogleError": "Google арқылы кіру қатесі: ",
+  "loginFacebookError": "Facebook арқылы кіру қатесі: ",
+
+  "registerTitle": "Тіркелу",
+  "registerSubtitle": "Жаяу жорық басталсын",
+  "registerName": "Толық аты",
+  "registerEmail": "Эл. пошта",
+  "registerPassword": "Құпия сөз",
+  "registerConfirmPassword": "Құпия сөзді растау",
+  "registerButton": "Тіркелу",
+  "registerAlreadyHaveAccount": "Тіркелдіңіз бе? ",
+  "registerSignIn": "Кіру",
+  "registerOrSignUpWith": "Немесе тіркелу",
+  "registerAgreePrefix": "Мен мыналармен келісемін ",
+  "registerSuccessMessage": "Тіркелу сәтті! Енді кіре аласыз.",
+  "registerErrorPrefix": "Тіркелу қатесі: ",
+  "registerGoogleSuccess": "Google арқылы тіркелу сәтті!",
+  "registerFacebookSuccess": "Facebook арқылы тіркелу сәтті!",
+  "registerGoogleError": "Google арқылы тіркелу қатесі: ",
+  "registerFacebookError": "Facebook арқылы тіркелу қатесі: ",
+  "registerAgreeTermsRequired": "Қолдану шарттары мен Құпиялылық саясатымен келісіңіз",
+
+  "validationRequired": "Бұл өріс міндетті",
+  "validationEmailRequired": "Эл. поштаңызды енгізіңіз",
+  "validationEmailInvalid": "Жарамды эл. пошта мекенжайын енгізіңіз",
+  "validationPasswordRequired": "Құпия сөзіңізді енгізіңіз",
+  "validationPasswordMin": "Құпия сөз кем дегенде 8 таңбадан тұруы керек",
+  "validationPasswordMatch": "Құпия сөздер сәйкес келмейді",
+  "validationNameRequired": "Атыңызды енгізіңіз",
+  "validationConfirmPasswordRequired": "Құпия сөзіңізді растаңыз",
+
+  "agreePrefix": "Жалғастыру арқылы сіз мыналармен келісесіз",
+  "agreeAnd": "және",
+  "termsOfService": "Қолдану шарттары",
+  "privacyPolicy": "Құпиялылық саясаты",
+
+  "cancel": "Болдырмау",
+  "confirm": "Растау",
+  "retry": "Қайталау",
+  "close": "Жабу",
+  "send": "Жіберу",
+  "edit": "Өңдеу",
+  "search": "Іздеу",
+  "filter": "Сүзгі",
+  "share": "Бөлісу",
+  "all": "Барлығы",
+  "error": "Қате",
+  "loading": "Жүктелуде...",
+  "selectLanguage": "Тілді таңдаңыз",
+  "langKazakh": "Қазақша",
+  "langRussian": "Русский",
+  "langEnglish": "English",
+  "errorLoadingPrefix": "Жүктеу қатесі: ",
+  "errorPrefix": "Қате: ",
+
+  "discoverHeading": "Маршруттарды табу",
+  "discoverFilterDifficulty": "Қиындық бойынша сүзу",
+  "discoverAllRoutes": "Барлық маршруттар",
+  "discoverEasy": "Оңай",
+  "discoverModerate": "Орташа",
+  "discoverHard": "Қиын",
+  "discoverAiReco": "ЖИ ұсынымдары",
+  "discoverAiRecoSubtitle": "Сіздің қалауларыңызға негізделген тамаша маршруттар!",
+  "discoverNoTrails": "Маршруттар табылмады",
+  "discoverViewTrail": "Маршрутты қарау",
+  "discoverFindFriends": "Достар табу",
+  "discoverTouristsSuffix": "турист",
+  "discoverFilterLabel": "Сүзгі: {difficulty}",
+  "@discoverFilterLabel": {
+    "placeholders": {
+      "difficulty": { "type": "String" }
+    }
+  },
+  "discoverGoToFriendsTab": "Серіктес іздеу үшін «Серіктер» қойындысына өтіңіз",
+
+  "partnersHeading": "Тексерілген саяхатшылар",
+  "partnersAiMatch": "ЖИ серіктесті таңдау",
+  "partnersAiMatchSubtitle": "Сіздің стиліңіз бен қызығушылықтарыңызға негізделген сенімді серіктестерді табыңыз!",
+  "partnersFindNew": "Жаңа достар табу",
+  "partnersFilterExp": "Тәжірибе бойынша сүзу",
+  "partnersAll": "Барлығы",
+  "partnersBeginner": "Бастаушы",
+  "partnersIntermediate": "Орта деңгей",
+  "partnersAdvanced": "Тәжірибелі",
+  "partnersNoFound": "Серіктестер табылмады",
+  "partnersUpcomingHikes": "Алдағы жорықтар",
+  "partnersChat": "Чат",
+  "partnersConnect": "Байланысу",
+  "partnersMsgSent": "Хабарлама жіберілді!",
+  "partnersConnectMessage": "Сәлем! Бірге жорық жасау үшін байланысқым келеді!",
+  "partnersJoin": "Қосылу",
+  "partnersJoinSuccess": "Сіз жорыққа сәтті қосылдыңыз!",
+  "partnersOrganizer": "Ұйымдастырушы: {name}",
+  "@partnersOrganizer": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "partnersSpotsLeft": "Осталось {n} мест",
+  "@partnersSpotsLeft": {
+    "placeholders": {
+      "n": { "type": "int" }
+    }
+  },
+  "partnersLastActive": "Белсенді {time}",
+  "@partnersLastActive": {
+    "placeholders": {
+      "time": { "type": "String" }
+    }
+  },
+  "partnersLoginRequired": "Кіруіңізді сұраймыз",
+  "partnersSearchTitle": "Серіктестерді іздеу",
+  "partnersLocationLabel": "Орналасу",
+  "partnersLocationHint": "Мысалы: Алматы",
+  "partnersSearchButton": "Іздеу",
+  "partnersHikesCount": "{n} жорық",
+  "@partnersHikesCount": {
+    "placeholders": {
+      "n": { "type": "int" }
+    }
+  },
+  "partnersLevel": "Дең. {n}",
+  "@partnersLevel": {
+    "placeholders": {
+      "n": { "type": "int" }
+    }
+  },
+  "partnersInterests": "Қызығушылықтар",
+
+  "aiChat": "Чат",
+  "aiRoutes": "Маршруттар",
+  "aiNature": "Табиғат",
+  "aiSafety": "Қауіпсіздік",
+  "aiEco": "Экологиялық нұсқаушы",
+  "aiThinking": "ЖИ ойланып жатыр...",
+  "aiErrorConnection": "ЖИ-ге қосылу қатесі. Байланысты тексеріп, қайталаңыз.",
+  "aiInputHint": "Сұрақ қойыңыз...",
+  "aiInputHintWithMedia": "Сипаттаңыз немесе жіберіңіз...",
+  "aiWelcomeMessage": "Сәлем! Мен сіздің жаяу жорыққа арналған ЖИ-серіктесіңізмін. Маршруттар, қауіпсіздік, табиғат немесе жабдық туралы сұраңыз! Фото жіберіп, өсімдіктерді, жануарларды анықтатып, кеңес ала аласыз.",
+  "aiQuickTip1": "Жаңадан бастаушыға маршрут ұсын",
+  "aiQuickTip2": "Жорыққа не алу керек?",
+  "aiQuickTip3": "Қауіпсіздік кеңестері",
+  "aiQuickTip4": "Өсімдікті қалай анықтауға болады?",
+  "aiRoutesTip1": "Демалыс күніне жаңадан бастаушыға арналған маршрут",
+  "aiRoutesTip2": "Фотосуретке арналған үздік маршруттар",
+  "aiRoutesTip3": "500м биіктік жинайтын маршрут",
+  "aiRoutesTip4": "Қысқа қауіпсіз маршрут",
+  "aiRoutesTitle": "ЖИ-дан маршруттар туралы сұраңыз",
+  "aiRoutesSubtitle": "Ауа-райы, қиындық және деңгейіңізге байланысты ұсынымдар",
+  "aiNatureTitle": "Табиғат сарапшысы",
+  "aiNatureSubtitle": "Өсімдікті, жануарды немесе саңырауқұлақты сипаттаңыз — ЖИ анықтауға көмектеседі",
+  "aiNatureWarning": "Анықталмаған өсімдіктер мен саңырауқұлақтарды жемеңіз",
+  "aiNatureTip1": "Ақ қабықты биік ағаш",
+  "aiNatureTip2": "Ормандағы қызыл жидектер — жей беруге бола ма?",
+  "aiNatureTip3": "Күзде қандай саңырауқұлақтар өседі?",
+  "aiSafetyTitle": "Қауіпсіздік жаттықтырушысы",
+  "aiSafetyEmergencyPlan": "Апаттық іс-қимыл жоспары",
+  "aiSafetyEmergencySubtitle": "Автоматты түрде жасалған хаттама",
+  "aiSafetyGearList": "Жабдық тізімі",
+  "aiSafetyGearSubtitle": "Сіздің маршрутыңызға арналған",
+  "aiSafetyTip1": "Жоғалып қалсам не істеу керек?",
+  "aiSafetyTip2": "3 күнге жабдық тізімі",
+  "aiSafetyTip3": "Жылан шаққанда алғашқы көмек",
+  "aiSafetyMoreDetails": "{title}: толығырақ айтып бер",
+  "@aiSafetyMoreDetails": {
+    "placeholders": {
+      "title": { "type": "String" }
+    }
+  },
+  "aiEcoTitle": "Экологиялық нұсқаушы",
+  "aiEcoSubtitle": "«Із қалдырма» принциптері мен экологиялық жорық туралы сұраңыз",
+  "aiEcoTip1": "Leave No Trace принциптері",
+  "aiEcoTip2": "Жорықта қалдықтарды қалай жою керек?",
+  "aiEcoTip3": "Экологиялық жабдық",
+  "aiImageDescribeHint": "Бұл суретте не бар? Толық сипатта.",
+
+  "shopCategories": "Санат бойынша дүкен",
+  "shopBackpacks": "Жүктаптар",
+  "shopFootwear": "Аяқ киім",
+  "shopClothing": "Киім",
+  "shopCamping": "Кемпинг",
+  "shopFeatured": "Ұсынылған тауарлар",
+  "shopNoProducts": "Тауарлар жоқ",
+  "shopCart": "Себет",
+  "shopCartClear": "Тазалау",
+  "shopCartEmpty": "Себет бос",
+  "shopCartEmptyHint": "Сатып алу үшін тауарлар қосыңыз",
+  "shopAddToCart": "Себетке қосу",
+  "shopInCart": "Себетте ({n})",
+  "@shopInCart": {
+    "placeholders": {
+      "n": { "type": "int" }
+    }
+  },
+  "shopTotal": "Барлығы:",
+  "shopCheckout": "Тапсырыс беру",
+  "shopOrderPlaced": "Тапсырыс сәтті берілді!",
+  "shopSellItem": "Тауар сату",
+  "shopContact": "Байланыс",
+  "shopMsgYour": "Сіздің хабарламаңыз",
+  "shopMsgSent": "Хабарлама {name}-ға жіберілді",
+  "@shopMsgSent": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "shopAddedToCart": "{name} себетке қосылды",
+  "@shopAddedToCart": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "shopSharePrefix": "Бөлісу: {name} - ${price}",
+  "@shopSharePrefix": {
+    "placeholders": {
+      "name": { "type": "String" },
+      "price": { "type": "String" }
+    }
+  },
+  "shopCheckoutTitle": "Тапсырысты ресімдеу",
+  "shopContactTitle": "Байланысу {name}",
+  "@shopContactTitle": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+
+  "profileStats": "Статистика",
+  "profileHikes": "Жорықтар",
+  "profileDistance": "Қашықтық",
+  "profileElevation": "Биіктік",
+  "profileDays": "Күндер",
+  "profileActivity": "Белсенділік",
+  "profileGoals": "2024 мақсаттары",
+  "profileRecentHikes": "Соңғы жорықтар",
+  "profileAchievements": "Жетістіктер",
+  "profileFavoriteTrail": "Сүйікті маршрут",
+  "profileAiInsights": "ЖИ түсініктемелері",
+  "profilePhotos": "Фотолар",
+  "profileNoPhotos": "Әзірге фотолар жоқ",
+  "profileNoPhotosHint": "Камерадан немесе галереядан фото қосыңыз",
+  "profileMyPhotos": "Менің фотоларым",
+  "profileMemberSince": "Мүше бастап {date}",
+  "@profileMemberSince": {
+    "placeholders": {
+      "date": { "type": "String" }
+    }
+  },
+  "profileVisited": "Биыл {n} рет барылды",
+  "@profileVisited": {
+    "placeholders": {
+      "n": { "type": "int" }
+    }
+  },
+  "profileVisit": "Бару",
+  "profileMaxLevel": "Максималды деңгей!",
+  "profileEarned": "Алынды!",
+  "profileNotEarned": "Әлі алынбады",
+  "profileLevel": "Деңгей {level}",
+  "@profileLevel": {
+    "placeholders": {
+      "level": { "type": "int" }
+    }
+  },
+  "profileNextLevel": "Деңгей {current} / {max}\nКелесі: деңгей {next}",
+  "@profileNextLevel": {
+    "placeholders": {
+      "current": { "type": "int" },
+      "max": { "type": "int" },
+      "next": { "type": "int" }
+    }
+  },
+  "profileAiInsightRefreshHint": "Жеке түсініктемелер жасау үшін жаңарту түймесін басыңыз",
+  "profileHikesMonthly": "Айлар бойынша жорықтар",
+  "profileDistanceCumulative": "Жалпы қашықтық (км)",
+  "profileHikesTooltip": "{n} жорық",
+  "@profileHikesTooltip": {
+    "placeholders": {
+      "n": { "type": "int" }
+    }
+  },
+  "profileDistanceTooltip": "{n} км",
+  "@profileDistanceTooltip": {
+    "placeholders": {
+      "n": { "type": "String" }
+    }
+  },
+  "profileEditButton": "Өңдеу",
+  "profileSettingsButton": "Параметрлер",
+  "profilePhotoError": "Суретті таңдау қатесі: {error}",
+  "@profilePhotoError": {
+    "placeholders": {
+      "error": { "type": "String" }
+    }
+  },
+  "profileHikeDetails": "Толығырақ",
+  "profileHikeDate": "Күні: {date}",
+  "@profileHikeDate": {
+    "placeholders": {
+      "date": { "type": "String" }
+    }
+  },
+  "profileHikeDistanceLabel": "Қашықтық: {distance}",
+  "@profileHikeDistanceLabel": {
+    "placeholders": {
+      "distance": { "type": "String" }
+    }
+  },
+  "profileHikeTimeLabel": "Уақыт: {time}",
+  "@profileHikeTimeLabel": {
+    "placeholders": {
+      "time": { "type": "String" }
+    }
+  },
+  "profileHikeElevationLabel": "Биіктік: {elevation}м",
+  "@profileHikeElevationLabel": {
+    "placeholders": {
+      "elevation": { "type": "int" }
+    }
+  },
+  "profileHikePhotosLabel": "Фото: {n}",
+  "@profileHikePhotosLabel": {
+    "placeholders": {
+      "n": { "type": "int" }
+    }
+  },
+  "profileHikePartnersLabel": "Серіктестер: {partners}",
+  "@profileHikePartnersLabel": {
+    "placeholders": {
+      "partners": { "type": "String" }
+    }
+  },
+  "profileHikePhotosCount": "{n} фото",
+  "@profileHikePhotosCount": {
+    "placeholders": {
+      "n": { "type": "int" }
+    }
+  },
+
+  "searchHint": "Маршруттарды, серіктестерді, тауарларды іздеу...",
+  "searchEnterTerm": "Іздеу сөзін енгізіңіз",
+  "searchNoResults": "\"{query}\" үшін нәтижелер жоқ",
+  "@searchNoResults": {
+    "placeholders": {
+      "query": { "type": "String" }
+    }
+  },
+  "searchSuggestFor": "Іздеу:",
+  "searchTrails": "Маршруттар",
+  "searchPartners": "Жорық серіктестері",
+  "searchProducts": "Жабдық және тауарлар",
+  "searchTrailsCount": "Маршруттар ({n})",
+  "@searchTrailsCount": {
+    "placeholders": {
+      "n": { "type": "int" }
+    }
+  },
+  "searchPartnersCount": "Серіктестер ({n})",
+  "@searchPartnersCount": {
+    "placeholders": {
+      "n": { "type": "int" }
+    }
+  },
+  "searchProductsCount": "Тауарлар ({n})",
+  "@searchProductsCount": {
+    "placeholders": {
+      "n": { "type": "int" }
+    }
+  },
+
+  "messagesTitle": "Хабарламалар",
+  "messagesEmpty": "Әзірге сөйлесу жоқ",
+  "messagesEmptyHint": "Жорық серіктестерімен сөйлесе бастаңыз!",
+  "chatInputHint": "Хабарлама жазыңыз...",
+  "chatNoMessages": "Хабарламалар жоқ",
+  "chatStartConversation": "Сөйлесе бастаңыз!",
+  "chatSendFailed": "Хабарлама жіберілмеді: {error}",
+  "@chatSendFailed": {
+    "placeholders": {
+      "error": { "type": "String" }
+    }
+  },
+
+  "trailNotFound": "Маршрут табылмады",
+  "trailWeatherLoading": "Ауа-райы жүктелуде...",
+  "trailMap": "Карта",
+  "trailOpenMap": "Картаны ашу",
+  "trailOffline": "Офлайн",
+  "trailDescription": "Сипаттама",
+  "trailAiReco": "ЖИ ұсынымы",
+  "trailStartRoute": "Маршрутты бастау",
+  "trailDistance": "Қашықтық",
+  "trailTime": "Уақыт",
+  "trailRating": "Рейтинг",
+  "trailMapsError": "Карта қосымшасын ашу мүмкін болмады",
+  "trailSharePrefix": "Бөлісу: {name}",
+  "@trailSharePrefix": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+
+  "editProfileTitle": "Профильді өңдеу",
+  "editProfilePersonalInfo": "Жеке ақпарат",
+  "editProfileNameLabel": "Аты *",
+  "editProfileNameRequired": "Аты міндетті",
+  "editProfileExperience": "Тәжірибе деңгейі",
+  "editProfileLocation": "Орналасу",
+  "editProfileBio": "Өзі туралы",
+  "editProfileSave": "Сақтау",
+  "profileUpdated": "Профиль сәтті жаңартылды!",
+
+  "settingsTitle": "Параметрлер",
+  "settingsPasswordChanged": "Құпия сөз сәтті жаңартылды",
+  "settingsEmailChanged": "Эл. пошта сәтті жаңартылды",
+  "settingsLogout": "Шығу",
+  "settingsPasswordNew": "Жаңа құпия сөз",
+  "settingsPasswordConfirm": "Құпия сөзді растау",
+  "settingsPasswordMin": "Құпия сөз кем дегенде 6 таңбадан тұруы керек",
+  "settingsPasswordMismatch": "Құпия сөздер сәйкес келмейді",
+  "settingsAccount": "Аккаунт",
+  "settingsEditProfile": "Профильді өңдеу",
+  "settingsChangePassword": "Құпия сөзді өзгерту",
+  "settingsChangeEmail": "Эл. поштаны өзгерту",
+  "settingsPreferences": "Қалаулар",
+  "settingsPushNotifications": "Push-хабарламалар",
+  "settingsPushNotificationsSubtitle": "Жорық жаңартулары мен еске салуларды алу",
+  "settingsLocationServices": "Орналасу қызметтері",
+  "settingsLocationServicesSubtitle": "Маршруттық навигация үшін GPS іске қосу",
+  "settingsDarkMode": "Күңгірт режим",
+  "settingsDarkModeSubtitle": "Аз жарықта көзге жайлылық",
+  "settingsUnitsLanguage": "Өлшем бірлігі және тіл",
+  "settingsDistanceUnit": "Қашықтық бірлігі",
+  "settingsDistanceKm": "Километр",
+  "settingsDistanceMi": "Миль",
+  "settingsLanguage": "Тіл",
+  "settingsPrivacySecurity": "Жекелік және қауіпсіздік",
+  "settingsProfileVisibility": "Профиль көрінісі",
+  "settingsProfileVisibilitySubtitle": "Профиліңізді кім көре алатынын басқарыңыз",
+  "settingsActivityHistory": "Белсенділік тарихы",
+  "settingsActivityHistorySubtitle": "Жорық тарихыңызды басқарыңыз",
+  "settingsDownloadData": "Деректерімді жүктеу",
+  "settingsSupport": "Қолдау",
+  "settingsHelpCenter": "Анықтама орталығы",
+  "settingsSendFeedback": "Кері байланыс жіберу",
+  "settingsAbout": "Бағдарлама туралы",
+  "settingsVersion": "1.0.0 нұсқасы",
+  "settingsChangePasswordTitle": "Құпия сөзді өзгерту",
+  "settingsCurrentPassword": "Ағымдағы құпия сөз",
+  "settingsChangeEmailTitle": "Эл. поштаны өзгерту",
+  "settingsNewEmail": "Жаңа эл. пошта мекенжайы",
+  "settingsConfirmPasswordLabel": "Құпия сөзді растау",
+  "settingsUpdate": "Жаңарту",
+  "settingsSelectLanguage": "Тілді таңдаңыз",
+  "settingsProfileVisibilityTitle": "Профиль көрінісі",
+  "settingsVisibilityEveryone": "Барлығы",
+  "settingsVisibilityFriends": "Достар ғана",
+  "settingsVisibilityPrivate": "Жабық",
+  "settingsSignOutTitle": "Шығу",
+  "settingsSignOutConfirm": "Шынымен шығасыз ба?",
+  "settingsSignOut": "Шығу",
+  "settingsFeedbackTitle": "Кері байланыс жіберу",
+  "settingsFeedbackHint": "Пікіріңізді жазыңыз...",
+  "settingsFeedbackSendEmail": "Эл. пошта арқылы жіберу",
+  "settingsFeedbackSubmit": "Жіберу",
+  "settingsFeedbackThankYou": "Пікіріңіз үшін рахмет!",
+  "settingsDataDownloadTitle": "Деректерді жүктеу",
+  "settingsDataDownloadContent": "Профиль, жорық тарихы және қалауларыңыздан тұратын деректер жиынтығын дайындаймыз.",
+  "settingsDataExportEmail": "Экспорттау және жіберу",
+  "settingsDataExportError": "Деректерді дайындауда қате: {error}",
+  "@settingsDataExportError": {
+    "placeholders": {
+      "error": { "type": "String" }
+    }
+  },
+  "settingsDataExportNoEmail": "Деректер дайын. Эл. пошта клиентін ашу мүмкін болмады.",
+
+  "activityTitle": "Белсенділік тарихы",
+  "activityNoHistory": "Жорық тарихы жоқ",
+  "activityNoHistoryHint": "Маршруттарды зерттеп, тарихыңызды жасаңыз!",
+
+  "helpTitle": "Анықтама орталығы",
+  "helpHowCanWeHelp": "Қалай көмектесе аламыз?",
+  "helpFindAnswers": "Жиі қойылатын сұрақтардан жауап табыңыз",
+  "helpFAQTitle": "Жиі қойылатын сұрақтар",
+  "helpStillNeedHelp": "Тағы да көмек қажет пе?",
+  "helpEmailSupport": "Эл. пошта арқылы қолдау",
+
+  "offlineMapSaved": "\"{name}\" картасы офлайн үшін сақталды",
+  "@offlineMapSaved": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "offlineMapSaveError": "Сақтау қатесі: {error}",
+  "@offlineMapSaveError": {
+    "placeholders": {
+      "error": { "type": "String" }
+    }
+  },
+  "offlineMapSavedRoutes": "Сақталған маршруттар",
+  "offlineMapSavedTooltip": "Сақталды",
+  "offlineMapSaveTooltip": "Офлайн үшін сақтау",
+
+  "addProductTitle": "Тауар қосу",
+  "addProductSuccess": "Тауар сәтті қосылды!",
+  "addProductInfo": "Тауар туралы ақпарат",
+  "addProductName": "Тауар атауы *",
+  "addProductBrand": "Бренд *",
+  "addProductPrice": "Баға *",
+  "addProductOriginalPrice": "Бастапқы баға",
+  "addProductCategory": "Санат",
+  "addProductCondition": "Жағдайы",
+  "addProductFeatures": "Ерекшеліктер (үтір арқылы)",
+  "addProductFeaturesHint": "Су өткізбейтін, Жеңіл, Берік",
+  "addProductImageUrl": "Сурет URL",
+  "addProductSellerInfo": "Сатушы туралы ақпарат",
+  "addProductSellerName": "Сатушы аты *",
+  "addProductSellerType": "Сатушы түрі",
+  "addProductSellerLocation": "Орналасу *",
+  "addProductSubmit": "Тауар қосу",
+  "addProductNameRequired": "Аты міндетті",
+  "addProductBrandRequired": "Бренд міндетті",
+  "addProductPriceRequired": "Баға міндетті",
+  "addProductPriceInvalid": "Жарамсыз баға",
+  "addProductSellerNameRequired": "Сатушы аты міндетті",
+  "addProductLocationRequired": "Орналасу міндетті",
+
+  "addTripButton": "Жорық қосу",
+  "addTripTitle": "Жорық жасау",
+  "addTripSuccess": "Жорық сәтті жасалды!",
+  "addTripError": "Жорық жасауда қате: {error}",
+  "@addTripError": {
+    "placeholders": {
+      "error": { "type": "String" }
+    }
+  },
+  "addTripTitleLabel": "Жорық атауы",
+  "addTripTitleRequired": "Атауы міндетті",
+  "addTripDateLabel": "Күні",
+  "addTripDateRequired": "Күні міндетті",
+  "addTripLocationLabel": "Орналасу",
+  "addTripLocationRequired": "Орналасу міндетті",
+  "addTripDifficultyLabel": "Қиындық",
+  "addTripMaxParticipants": "Макс. қатысушылар",
+  "addTripSubmit": "Жорық жасау"
+}

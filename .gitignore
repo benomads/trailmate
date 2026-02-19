@@ -1,0 +1,49 @@
+# ── Sensitive credentials & secrets (NEVER commit these) ─────────────────────
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Firebase platform config files
+**/android/app/google-services.json
+**/ios/Runner/GoogleService-Info.plist
+**/lib/firebase_options.dart
+
+# Spring Boot config with real credentials
+**/src/main/resources/application.properties
+**/src/main/resources/application-local.properties
+**/src/main/resources/application-prod.properties
+
+# Android signing keys
+**/*.keystore
+**/*.jks
+**/key.properties
+
+# ── OS & editor ───────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# ── Build output ──────────────────────────────────────────────────────────────
+**/build/
+**/dist/
+**/target/
+**/node_modules/
+
+# ── Root-level non-project files ─────────────────────────────────────────────
+*.docx
+~$*
+figma.txt
+nul
+.claude/
+/Hiking-Companion-App/
+/TrailMate/
+
+# ── Flutter generated ─────────────────────────────────────────────────────────
+**/.dart_tool/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/flutter_export_environment.sh
+**/.packages
